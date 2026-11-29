@@ -1,0 +1,42 @@
+{
+  "banned": [
+    "salma",
+    "bhakti husada",
+    "sukamaju",
+    "harapan sehat",
+    "kesehatan cendekia",
+    "\\bners\\b",
+    "keperawatan",
+    "nursing",
+    "kebidanan",
+    "fiktif",
+    "templat perawat",
+    "example\\.com",
+    "surakarta",
+    "hrdworking",
+    "apoteker",
+    "puskesmas",
+    "812-0000"
+  ],
+  "must": [
+    "Mohammad Rafi Zulfikar",
+    "rafizulfikar28@gmail.com",
+    "6282114785358",
+    "+62 821-1478-5358",
+    "linkedin.com/in/mohammad-rafi-zulfikar-021abb1b4",
+    "3.45",
+    "Politeknik Negeri Semarang",
+    "PT ASTRA TOL NUSANTARA",
+    "PT ADHI KARYA",
+    "Cipali",
+    "Semarang–Solo",
+    "Yogyakarta–Bawen",
+    "BNSP",
+    "Proctor",
+    "CBR",
+    "Sandcone",
+    "SAP2000",
+    "AutoCAD",
+    "hauling road"
+  ]
+}
