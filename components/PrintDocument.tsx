@@ -227,8 +227,10 @@ export default function PrintDocument() {
             </div>
             <div style={{ background: `linear-gradient(160deg, ${EM} 0%, ${EMD} 100%)`, borderRadius: '6mm', padding: '9mm', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
               <p style={{ fontSize: 7.5, letterSpacing: '0.26em', fontWeight: 800, color: INK }}>{t('awards.label')}</p>
-              <p style={{ fontFamily: OSW, fontSize: '58pt', fontWeight: 700, lineHeight: 1, color: '#fff', marginTop: 12 }}>BNSP</p>
-              <h3 style={{ fontFamily: OSW, fontSize: '19pt', fontWeight: 700, lineHeight: 1.16, textTransform: 'uppercase', marginTop: 12 }}>{t('award.1.title')}</h3>
+              <div style={{ background: '#fff', padding: '1.4mm', borderRadius: '2mm', alignSelf: 'center', marginTop: '4mm' }}>
+                <Photo src="/galeri/cert-1.jpg" w="49mm" h="68mm" fit="contain" />
+              </div>
+              <h3 style={{ fontFamily: OSW, fontSize: '15pt', fontWeight: 700, lineHeight: 1.16, textTransform: 'uppercase', marginTop: 9 }}>{t('award.1.title')}</h3>
               <p style={{ fontSize: '10pt', lineHeight: 1.45, marginTop: 9, fontWeight: 700 }}>{t('award.1.issuer')}</p>
               <p style={{ fontSize: '9pt', lineHeight: 1.45, marginTop: 5 }}>{t('award.1.desc')}</p>
             </div>
@@ -265,25 +267,26 @@ export default function PrintDocument() {
         <div style={{ position: 'relative', display: 'grid', gridTemplateColumns: '106mm 1fr', gap: '10mm', height: '100%' }}>
           <Info prefix="work" i={3} tone="dark" size="8.6pt" />
           <div style={{ alignSelf: 'center' }}>
-            <Photo src="/galeri/work-3-1.jpg" w="153mm" h="86mm" style={{ borderRadius: '5mm' }} />
+            <Photo src="/galeri/work-3-5.jpg" w="153mm" h="86mm" style={{ borderRadius: '5mm' }} />
             <div style={{ display: 'flex', gap: '3mm', marginTop: '3mm', width: '153mm' }}>
-              {[2, 3, 4].map((m) => <Photo key={m} src={`/galeri/work-3-${m}.jpg`} w="49.0mm" h="46mm" style={{ borderRadius: '3mm' }} />)}
+              {[1, 2, 3].map((m) => <Photo key={m} src={`/galeri/work-3-${m}.jpg`} w="49.0mm" h="46mm" style={{ borderRadius: '3mm' }} />)}
             </div>
           </div>
         </div>
       </Page>
 
-      {/* 7. Pengujian material */}
+      {/* 7. Foto beton & struktur */}
       <Page n={7} tone="paper">
         <div style={{ position: 'relative' }}>
-          <Head tone="paper" label={t('act.label')} title={t('act.title')} sub={t('act.subtitle')} />
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '5mm', marginTop: '8mm' }}>
-            {[1, 2, 3, 4, 5].map((m) => <Photo key={m} src={`/galeri/act-1-${m}.jpg`} w="100%" h="66mm" style={{ borderRadius: '4mm' }} />)}
-            <div style={{ height: '66mm', borderRadius: '4mm', background: INK, color: '#fff', padding: '6mm 7mm', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
-              <p style={{ fontFamily: OSW, fontSize: '15pt', fontWeight: 700, color: EMB }}>{t('act.1.period')}</p>
-              <h3 style={{ fontFamily: OSW, fontSize: '14pt', fontWeight: 700, lineHeight: 1.16, textTransform: 'uppercase', marginTop: 3 }}>{t('act.1.inst')}</h3>
-              <Bullets text={t('act.1.desc')} size="9.4pt" color="#eff6ff" />
-            </div>
+          <Head tone="paper" label={t('field.label')} title={t('field.title')} />
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '5mm', marginTop: '14mm' }}>
+            {[1, 2, 3].map((m) => (
+              <div key={m}>
+                <Photo src={`/galeri/beton-${m}.jpg`} w="100%" h="64.7mm" style={{ borderRadius: '4mm' }} />
+                <h3 style={{ fontFamily: OSW, fontSize: '16pt', fontWeight: 700, textTransform: 'uppercase', lineHeight: 1.15, marginTop: 11 }}>{t(`field.${m}.t`)}</h3>
+                <p style={{ fontSize: '9.4pt', fontWeight: 600, color: MUTED, marginTop: 4, borderTop: `2px solid ${EM}`, paddingTop: 5 }}>{t(m < 3 ? 'field.cipali' : 'field.girder')}</p>
+              </div>
+            ))}
           </div>
         </div>
       </Page>

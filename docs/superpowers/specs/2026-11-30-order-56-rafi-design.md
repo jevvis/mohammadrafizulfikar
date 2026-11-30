@@ -17,6 +17,18 @@ Situs portofolio bilingual (ID/EN) Quality Control teknik sipil dari CV dan foto
 - Kartu sertifikasi tanpa gambar karena berkas sertifikat tidak ada. Kota dan LinkedIn mengikuti CV (kota tidak ada).
 - Tujuh kemampuan personal CV ditampilkan enam: Komunikasi dan Koordinasi digabung.
 
+## Tambahan klien (1 Des 2026), sudah diterapkan
+- Foto magang tidak ditampilkan: galeri pengujian material dihapus (bagian, menu, daftar portofolio, halaman PDF). Poin keputusan
+  dan desain di atas tentang galeri itu tidak berlaku lagi; perbedaan nomor 1 selesai.
+- Keterangan proyek pada foto boleh dicantumkan; wajah rekan kerja aman.
+- Slump test dan cek suhu (stempel Heavy Repair Fase 3 Cipali, PT Adhimix Kanci, 2 dan 7 September 2026) dipasang di pengalaman
+  Cipali. CV menulis slump test dan pengukuran temperatur pada Adhi Karya.
+- Stressing girder (tanpa stempel) dipasang di Adhi Karya mengikuti CV; proyek pada foto perlu dipastikan.
+- Pelat nomor motor pada foto slump test diburamkan.
+- Sertifikat SKK: halaman 1 dipasang dengan semua nomor dan QR diburamkan. Halaman 2 (pas foto dan QR) tidak dipasang.
+- PDF tetap 9 halaman; halaman 7 menjadi Beton & Struktur.
+- Pertanyaan kota domisili/gelar dijawab "boleh" tanpa menyebut isinya; belum diubah.
+
 ## Teks buatan pembuat situs
 Judul Tentang, kutipan, karakter kerja, bidang fokus, subjudul, tag, deskripsi kemampuan, pengelompokan keahlian,
 uraian galeri pengujian (dari nama berkas foto), angka "3 penugasan proyek tol" dan "3+ tahun" (dari CV),

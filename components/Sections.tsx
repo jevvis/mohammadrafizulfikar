@@ -1141,7 +1141,7 @@ export function AwardsSection() {
 
   const certificationsList = [1].map((id) => ({
     id,
-    image: undefined as string | undefined,
+    image: `/galeri/cert-${id}.jpg` as string | undefined,
     file: undefined as string | undefined,
     title: t(`award.${id}.title`),
     issuer: t(`award.${id}.issuer`),

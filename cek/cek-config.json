@@ -1,5 +1,8 @@
 {
   "banned": [
+    "\\bmagang\\b",
+    "atterberg",
+    "hammer test",
     "salma",
     "bhakti husada",
     "sukamaju",
@@ -19,6 +22,8 @@
     "812-0000"
   ],
   "must": [
+    "Slump test",
+    "10 Oktober 2023",
     "Mohammad Rafi Zulfikar",
     "rafizulfikar28@gmail.com",
     "6282114785358",

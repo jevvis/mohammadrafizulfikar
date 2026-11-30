@@ -29,13 +29,6 @@ const projects = [
   },
   {
     number: "04",
-    title: { id: "Pengujian Material & Tanah", en: "Material & Soil Testing" },
-    description: { id: "Hammer test, sandcone, Atterberg limit, dan sampel Proctor.", en: "Hammer test, sand cone, Atterberg limits, and Proctor samples." },
-    framework: "2023",
-    techStack: ["Testing", "Lab"],
-  },
-  {
-    number: "05",
     title: { id: "Supervisor K3 Konstruksi Utama Jenjang 6", en: "Principal Construction OHS Supervisor, Level 6" },
     description: { id: "Sertifikasi kompetensi K3 konstruksi.", en: "Construction OHS competency certification." },
     framework: "BNSP",
@@ -52,11 +45,11 @@ export default function ProjectList() {
       <div className="max-w-6xl mx-auto">
         <div className="mb-12">
           <p className="text-xs tracking-[0.3em] uppercase text-[var(--muted)] mb-3">{en ? 'PORTFOLIO' : 'PORTOFOLIO'}</p>
-          <h2 className="text-4xl md:text-5xl font-bold mb-3">{en ? 'Experience, Testing & Certification' : 'Pengalaman, Pengujian & Sertifikasi'}</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-3">{en ? 'Experience & Certification' : 'Pengalaman & Sertifikasi'}</h2>
           <p className="text-[var(--muted)] text-sm max-w-lg">
             {en
-              ? 'Construction quality control experience, material testing, and certification.'
-            : 'Pengalaman pengendalian mutu konstruksi, pengujian material, dan sertifikasi.'}
+              ? 'Construction quality control experience and certification.'
+            : 'Pengalaman pengendalian mutu konstruksi dan sertifikasi.'}
           </p>
         </div>
 

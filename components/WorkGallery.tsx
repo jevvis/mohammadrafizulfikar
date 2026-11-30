@@ -264,7 +264,7 @@ function Gallery({ prefix, sectionId, imageSets, showCta }: { prefix: string; se
                 </div>
               </div>
 
-              {/* Stacked Animated Photos (dilewati bila klien tidak mengirim foto untuk tempat magang ini) */}
+              {/* Stacked Animated Photos (dilewati bila klien tidak mengirim foto untuk pengalaman ini) */}
               {item.images.length > 0 && (
                 <div className="w-full lg:w-1/2">
                   <InternshipImageStack
@@ -282,12 +282,9 @@ function Gallery({ prefix, sectionId, imageSets, showCta }: { prefix: string; se
   )
 }
 
-const sets = (prefix: string, counts: number[]) => counts.map((count, i) => Array.from({ length: count }, (_, m) => `/galeri/${prefix}-${i + 1}-${m + 1}.jpg`))
+// urutan foto tiap pengalaman (nomor berkas)
+const WORK_PHOTOS = [[1, 9, 10, 2, 3, 4, 5, 6, 7, 8], [1, 2, 3, 4], [5, 1, 2, 3, 4]]
 
 export default function WorkGallery() {
-  return <Gallery prefix="work" sectionId="work" showCta imageSets={sets('work', [8, 4, 4])} />
-}
-
-export function ActivityGallery() {
-  return <Gallery prefix="act" sectionId="activities" showCta={false} imageSets={sets('act', [5])} />
+  return <Gallery prefix="work" sectionId="work" showCta imageSets={WORK_PHOTOS.map((nums, i) => nums.map((m) => `/galeri/work-${i + 1}-${m}.jpg`))} />
 }
